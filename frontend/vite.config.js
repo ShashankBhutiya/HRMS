@@ -23,10 +23,10 @@ export default defineConfig({
 			},
 			manifest: {
 				display: "standalone",
-				name: "Frappe HR",
-				short_name: "Frappe HR",
+				name: "CandyToy Corporate",
+				short_name: "CandyToy",
 				start_url: "/hrms",
-				description: "Everyday HR & Payroll operations at your fingertips",
+				description: "CandyToy Corporate HRMS Portal",
 				theme_color: "#ffffff",
 				icons: [
 					{

@@ -1,0 +1,9 @@
+{
+    "background_workers": 1,
+    "serve_default_site": true,
+    "webserver_port": 8000,
+    "db_host": "mariadb",
+    "redis_cache": "redis://redis:6379",
+    "redis_queue": "redis://redis:6379",
+    "redis_socketio": "redis://redis:6379"
+}
